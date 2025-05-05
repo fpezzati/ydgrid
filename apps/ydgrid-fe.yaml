@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: 'file:///tmp/ydgrid/apps'
     targetRevision: local
-    path: ydgrid-fe/k8s
+    path: apps/ydgrid-fe/k8s
   destination:
     server: https://kubernetes.default.svc
     namespace: ydgrid-fe

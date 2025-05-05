@@ -1,0 +1,30 @@
+#persistent volume and volume claim file
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: local-repo-volume
+  namespace: argocd
+  labels:
+    type: local
+spec:
+  storageClassName: standard
+  capacity:
+    storage: 1Gi
+  accessModes:
+    - ReadWriteOnce
+  hostPath:
+    path: /tmp/ydgrid
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: local-repo-pvc
+  namespace: argocd
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: standard
+  resources:
+    requests:
+      storage: 1Gi
+  volumeName: local-repo-volume
