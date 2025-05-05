@@ -1,0 +1,29 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  name: ydgrid-gtw
+  namespace: ydgrid-fe
+spec:
+  hostname: "*.ydgrid"
+  gatewayClassName: nginx
+  listeners:
+  - name: http
+    port: 80
+    protocol: HTTP
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: ydgrid-http
+spec:
+  parentRefs:
+  - name: ydgrid-gtw
+    namespace: ydgrid-fe
+  rules:
+  - matches:
+    - path:
+        type: PathPrefix
+        value: /
+    backendRefs:
+    - name: coffee
+      port: 80
