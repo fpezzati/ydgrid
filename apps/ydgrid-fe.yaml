@@ -8,9 +8,9 @@ metadata:
 spec:
   project: ydgrid
   source:
-    repoURL: 'file:///tmp/ydgrid/apps'
+    repoURL: 'file:///tmp/ydgrid'
     targetRevision: local
-    path: apps/ydgrid-fe/k8s
+    path: ydgrid-fe/k8s
   destination:
     server: https://kubernetes.default.svc
     namespace: ydgrid-fe
