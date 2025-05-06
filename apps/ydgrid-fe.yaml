@@ -3,15 +3,13 @@ kind: Application
 metadata:
   name: ydgrid-fe
   namespace: argocd
-  finalizers:
-    - resources-finalizer.argocd.argoproj.io
   labels:
     name: ydgrid-fe
 spec:
   project: ydgrid
   source:
     repoURL: 'file:///tmp/ydgrid'
-    targetRevision: local
+    targetRevision: ''
     path: ydgrid-fe/k8s
   destination:
     server: https://kubernetes.default.svc
@@ -20,3 +18,5 @@ spec:
     automated:
       prune: true
       selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
