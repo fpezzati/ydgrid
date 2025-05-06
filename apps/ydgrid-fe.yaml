@@ -6,10 +6,10 @@ metadata:
   labels:
     name: ydgrid-fe
 spec:
-  project: ydgrid
+  project: ydgrid-fe
   source:
     repoURL: 'file:///tmp/ydgrid'
-    targetRevision: ''
+    targetRevision: HEAD
     path: ydgrid-fe/k8s
   destination:
     server: https://kubernetes.default.svc
