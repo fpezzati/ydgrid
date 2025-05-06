@@ -4,7 +4,7 @@ name: ydgrid
 nodes:
   - role: control-plane
     extraMounts:
-      - hostPath: ./apps
+      - hostPath: .
         containerPath: /tmp/ydgrid
     extraPortMappings:
       - containerPort: 3000
