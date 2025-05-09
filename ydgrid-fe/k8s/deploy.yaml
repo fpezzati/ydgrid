@@ -15,6 +15,6 @@ spec:
               mountPath: /usr/share/nginx/html/
           ports:
           - containerPort: 80
-    volumes:
-      - name: ydgrid-fe-volume
-        path: /tmp/repo/ydgrid/ydgrid-fe/src
+      volumes:
+        - name: ydgrid-fe-volume
+          path: /tmp/repo/ydgrid/ydgrid-fe/src
