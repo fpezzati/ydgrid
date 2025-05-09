@@ -10,7 +10,7 @@ spec:
   source:
 #    repoURL: /tmp/ydgrid
     repoURL: https://sdbit-git.sdb.it/dev/java/apps/ydgrid.git
-    targetRevision: HEAD
+    targetRevision: local
     path: ydgrid-fe/k8s
   destination:
     server: https://kubernetes.default.svc
