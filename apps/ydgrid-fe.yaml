@@ -6,9 +6,10 @@ metadata:
   labels:
     name: ydgrid-fe
 spec:
-  project: ydgrid-fe
+  project: default
   source:
-    repoURL: 'file:///tmp/ydgrid'
+#    repoURL: /tmp/ydgrid
+    repoURL: https://sdbit-git.sdb.it/dev/java/apps/ydgrid.git
     targetRevision: HEAD
     path: ydgrid-fe/k8s
   destination:
