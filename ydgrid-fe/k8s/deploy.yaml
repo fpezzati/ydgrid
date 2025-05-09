@@ -17,5 +17,5 @@ spec:
           - containerPort: 80
       volumes:
         - name: ydgrid-fe-volume
-          hostlPath:
+          hostPath:
             path: /tmp/repo/ydgrid/ydgrid-fe/src
