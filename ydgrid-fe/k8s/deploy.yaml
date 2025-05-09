@@ -5,7 +5,13 @@ metadata:
   namespace: ydgrid-fe
 spec:
   replicas: 2
+  selector:
+    matchLabels:
+      app: ydgrid-fe-app
   template:
+    metadata:
+      labels:
+        app: ydgrid-fe-app
     spec:
       containers:
         - name: ydgrid-nginx
