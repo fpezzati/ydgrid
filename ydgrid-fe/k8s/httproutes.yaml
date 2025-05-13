@@ -1,0 +1,17 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: ydgrid-fe-mainhttproute
+spec:
+  parentRefs:
+  - name: ydgrid-fe-gateway
+  hostnames:
+  - "www.ydgrid.edu"
+  rules:
+  - matches:
+    - path:
+        type: PathPrefix
+        value: /
+    backendRefs:
+    - name: ydgrid-fe-svc
+      port: 3000
