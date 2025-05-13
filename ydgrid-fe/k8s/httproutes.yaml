@@ -5,8 +5,6 @@ metadata:
 spec:
   parentRefs:
   - name: ydgrid-fe-gateway
-  hostnames:
-  - "www.ydgrid.edu"
   rules:
   - matches:
     - path:
