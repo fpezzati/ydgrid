@@ -12,4 +12,5 @@ spec:
         value: /
     backendRefs:
     - name: ydgrid-fe-svc
+      namespace: ydgrid-fe
       port: 3000
