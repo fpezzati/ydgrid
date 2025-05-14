@@ -9,3 +9,4 @@ spec:
   - name: http
     protocol: HTTP
     port: 3000
+    hostname: "*.ydgrid.com"
