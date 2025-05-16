@@ -8,5 +8,5 @@ spec:
   listeners:
   - name: http
     protocol: HTTP
-    port: 3000
+    port: 80
     hostname: "*.ydgrid.com"
