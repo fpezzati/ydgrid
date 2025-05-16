@@ -10,11 +10,7 @@ spec:
   hostnames:
   - "fe.ydgrid.com"
   rules:
-  - matches:
-    - path:
-        type: PathPrefix
-        value: /
-    backendRefs:
+  - backendRefs:
     - name: ydgrid-fe-svc
       namespace: ydgrid-fe
-      port: 3000
+      port: 80
