@@ -5,10 +5,11 @@ metadata:
   name: ydgrid-fe-svc
   namespace: ydgrid-fe
 spec:
-  type: LoadBalancer
   ports:
-  - port: 3000
+  - port: 80
     protocol: TCP
     targetPort: 80
   selector:
     app: ydgrid-fe-app
+status:
+  loadBalancer: {}
