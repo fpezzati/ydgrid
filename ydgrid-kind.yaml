@@ -7,9 +7,9 @@ nodes:
       - hostPath: .
         containerPath: /tmp/ydgrid
     extraPortMappings:
-      - containerPort: 3000
-        hostPort: 3000
+      - containerPort: 3443
+        hostPort: 443
         protocol: TCP
       - containerPort: 3080
-        hostPort: 3080
+        hostPort: 80
         protocol: TCP

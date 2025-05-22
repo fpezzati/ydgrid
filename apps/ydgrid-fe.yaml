@@ -8,7 +8,6 @@ metadata:
 spec:
   project: default
   source:
-#    repoURL: /tmp/ydgrid
     repoURL: https://sdbit-git.sdb.it/dev/java/apps/ydgrid.git
     targetRevision: local
     path: ydgrid-fe/k8s
