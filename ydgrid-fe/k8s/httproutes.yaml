@@ -7,8 +7,6 @@ spec:
   parentRefs:
   - name: ydgrid-fe-gateway
     namespace: ydgrid-fe
-#  hostnames:
-#  - "fe.ydgrid.com"
   rules:
   - backendRefs:
     - name: ydgrid-fe-svc
