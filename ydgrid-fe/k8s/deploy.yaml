@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ydgrid-fe
+  name: ydgrid-fe-app
   namespace: ydgrid-fe
 spec:
   replicas: 2
