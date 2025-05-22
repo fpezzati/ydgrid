@@ -5,7 +5,7 @@ metadata:
   namespace: ydgrid-fe
 spec:
   parentRefs:
-  - name: ydgrid-fe-gateway
+  - name: ydgrid-fe-gtw
     namespace: ydgrid-fe
   rules:
   - backendRefs:
