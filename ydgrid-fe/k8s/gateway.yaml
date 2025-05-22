@@ -6,8 +6,8 @@ metadata:
 spec:
   gatewayClassName: nginx
   listeners:
-  - name: http
-    protocol: HTTP
+  - name: ydgrid-web
+    protocol: TCP
     port: 3000
     allowedRoutes:
       namespaces:

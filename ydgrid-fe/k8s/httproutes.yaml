@@ -1,0 +1,14 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: TCPRoute
+metadata:
+  name: ydgrid-fe-mainhttproute
+  namespace: ydgrid-fe
+spec:
+  parentRefs:
+  - name: ydgrid-fe-gateway
+    namespace: ydgrid-fe
+  rules:
+  - backendRefs:
+    - name: ydgrid-fe-svc
+      namespace: ydgrid-fe
+      port: 3000
