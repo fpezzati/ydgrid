@@ -8,7 +8,4 @@ spec:
   listeners:
   - name: ydgrid-web
     protocol: TCP
-    port: 3000
-    allowedRoutes:
-      namespaces:
-        from: Same
+    port: 80
