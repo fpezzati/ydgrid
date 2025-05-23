@@ -7,5 +7,5 @@ spec:
   gatewayClassName: nginx
   listeners:
   - name: ydgrid-web
-    protocol: TCP
+    protocol: HTTP
     port: 80
