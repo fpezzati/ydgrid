@@ -3,6 +3,8 @@ kind: Gateway
 metadata:
   name: ydgrid-fe-gtw
   namespace: ydgrid-fe
+  labels:
+    app.kubernetes.io/name: ydgrid-fe-gtw
 spec:
   gatewayClassName: nginx
   listeners:
