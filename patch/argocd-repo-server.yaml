@@ -308,8 +308,21 @@ spec:
           name: plugins
         - name: local-repo
           mountPath: /tmp/ydgrid
+        - name: local-git-config
+          mountPath: /home/argocd/.gitconfig
+          subPath: .gitconfig
       dnsPolicy: ClusterFirst
       initContainers:
+      - name: argocd-configure-git
+        image: alpine/git
+        command: ["sh", "-c"]
+        args:
+          - |
+            git config --global --add safe.directory /tmp/ydgrid
+            cp /root/.gitconfig /home/argocd/.gitconfig
+        volumeMounts:
+        - name: local-git-config
+          mountPath: /home/argocd
       - command:
         - /bin/cp
         - -n
@@ -379,3 +392,5 @@ spec:
       - name: local-repo
         persistentVolumeClaim:
           claimName: local-repo-pvc
+      - name: local-git-config
+        emptyDir: {}

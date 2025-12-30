@@ -8,8 +8,8 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://sdbit-git.sdb.it/dev/java/apps/ydgrid.git
-    targetRevision: local
+    repoURL: file:///tmp/ydgrid
+    targetRevision: HEAD
     path: ydgrid-fe/k8s
   destination:
     server: https://kubernetes.default.svc
