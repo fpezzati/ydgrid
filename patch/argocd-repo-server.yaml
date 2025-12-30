@@ -320,6 +320,7 @@ spec:
           - |
             git config --global --add safe.directory /tmp/ydgrid
             cp /root/.gitconfig /home/argocd/.gitconfig
+            chmod 744 /home/argocd/.gitconfig
         volumeMounts:
         - name: local-git-config
           mountPath: /home/argocd
