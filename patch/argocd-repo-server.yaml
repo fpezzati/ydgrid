@@ -318,9 +318,7 @@ spec:
         command: ["sh", "-c"]
         args:
           - |
-            git config --global --add safe.directory /tmp/ydgrid
-            cp /root/.gitconfig /home/argocd/.gitconfig
-            chmod 744 /home/argocd/.gitconfig
+            git config --system --add safe.directory /tmp/ydgrid
         volumeMounts:
         - name: local-git-config
           mountPath: /home/argocd
